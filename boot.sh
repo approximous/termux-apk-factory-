@@ -24,3 +24,11 @@ gh auth login -p https -w
 gh auth setup-git
 
 echo "[+] Done! Termux is ready to clone into ~/projects"
+
+# Check GitHub API auth status
+gh auth status
+
+# Test cloning a repository
+cd ~/projects
+gh repo clone owner/repo-name
+
