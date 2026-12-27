@@ -33,3 +33,19 @@ google-services.json
 
 # Android Profiling
 *.hprof
+
+# Signing keys & credentials
+*.keystore
+*.jks
+*.pk8
+*.pem
+
+# Build outputs & staging folders
+*.apk
+*.dex
+*.idsig
+build/
+stage_*/
+
+# Platform SDK stubs
+android.jar
